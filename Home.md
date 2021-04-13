@@ -1,1 +1,21 @@
-Welcome to the work-accumulated-repository wiki!
+开发管理规范
+软件开发过程
+数据接口规范
+Java开发规范（阿里巴巴Java开发规范）
+前端开发规范（vue 官方推荐规范）
+Git开发规范
+Spring Boot 项目规范
+数据库开发规范（整理中）
+部署实施规范（整理中）
+开发文档规范（整理中）
+Spring Boot Starter 开发规范
+日志规范
+mysql开发规范
+打包规范
+标准化产品开发维护规范
+测试规范
+java技术目标
+公共产品协同规范
+接口文档描述规范
+微服务单元测试
+设计工具
